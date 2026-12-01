@@ -16,20 +16,20 @@ export const hotspot = ([x, y, w, h]: Rect) => ({
 });
 
 // Where each sidebar item sits (measured from the live POS at 1440x1040).
-const row = (y: number): Rect => [16, y, 231, 40];
+const row = (y: number): Rect => [12, y, 224, 40];
 export const NAV: Record<AppKey, Record<string, Rect>> = {
   owner: {
-    dashboard: row(116), shops: row(160), people: row(256), payroll: row(300), expenses: row(344),
-    audit: row(440), reports: row(484), whatsapp: row(528), partners: row(572), settings: row(628),
+    dashboard: row(120), shops: row(162), people: row(252), payroll: row(294), expenses: row(336),
+    audit: row(426), reports: row(468), whatsapp: row(510), partners: row(552), settings: row(608),
   },
   manager: {
-    today: row(80), receive: row(136), inventory: row(192), count: row(248), staff: row(304), expenses: row(360), shifts: row(416),
+    today: row(88), receive: row(144), inventory: row(200), count: row(256), staff: row(312), expenses: row(368), shifts: row(424),
   },
-  cashier: { pos: row(80), mysales: row(136), shift: row(192) },
+  cashier: { pos: row(88), mysales: row(144), shift: row(200) },
 };
 // The cashier POS screen shows a collapsed icon sidebar, so its hotspots are small icons.
 export const NAV_ON: Partial<Record<AppKey, Record<string, Record<string, Rect>>>> = {
-  cashier: { pos: { pos: [16, 80, 40, 40], mysales: [16, 124, 40, 40], shift: [16, 168, 40, 40] } },
+  cashier: { pos: { pos: [14, 88, 44, 44], mysales: [14, 136, 44, 44], shift: [14, 184, 44, 44] } },
 };
 
 export const APPS: Record<AppKey, DemoScreen[]> = {

@@ -1,6 +1,6 @@
 
 :root{
-  --p:#8E33FF; --p2:#A766FF; --p-soft:#F1E7FF; --bg:#EEEEEE; --card:#FFFFFF; --ink:#181818; --mut:#6E6E6E;
+  --p:#8E33FF; --p2:#A766FF; --p-soft:#F1E7FF; --bg:#F5F5F5; --card:#FFFFFF; --ink:#181818; --mut:#6E6E6E;
   --line:#DADADA; --chip:#E9E9E9; --dark:#1B1B1D; --orange:#FF6B2C; --green:#1FC32E; --wa:#25D366;
   --r:28px; --shadow:0 10px 30px rgba(0,0,0,.06);
 }
