@@ -3,7 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { CONFIG } from "@/lib/config";
-import { WaLink } from "./ui";
+import { Logo, WaLink } from "./ui";
 import { WaIcon } from "./icons";
 
 const NAV = [
@@ -22,13 +22,13 @@ export default function Header() {
 
   useEffect(() => {
     try {
-      const t = (localStorage.getItem("campra_theme") as "light" | "dark") || "light";
+      const t = ((localStorage.getItem("onelook_theme") || localStorage.getItem("campra_theme")) as "light" | "dark") || "light";
       setTheme(t);
     } catch {}
   }, []);
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
-    try { localStorage.setItem("campra_theme", theme); } catch {}
+    try { localStorage.setItem("onelook_theme", theme); } catch {}
   }, [theme]);
   useEffect(() => setOpen(false), [path]);
 
@@ -37,7 +37,7 @@ export default function Header() {
 
   return (
     <header className="nav">
-      <Link href="/" className="logo">{CONFIG.brand}</Link>
+      <Link href="/" className="logo" aria-label={`${CONFIG.brand} POS home`}><Logo /></Link>
       <nav className={`links ${open ? "open" : ""}`}>
         {NAV.map((n) => (
           <Link key={n.key} href={n.href} className={active === n.key ? "on" : ""} onClick={() => setOpen(false)}>{n.label}</Link>

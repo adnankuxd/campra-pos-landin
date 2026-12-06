@@ -87,7 +87,7 @@ export function PricingCards() {
         return (
           <div key={p.name} className={`rc-wrap rv rc-${idx}${p.popular ? " pop" : ""}`}>
             {p.popular && (
-              <span className="rc-stamp" aria-label="Most popular"><span>★ Most ★</span><b>Popular</b><span>Campra</span></span>
+              <span className="rc-stamp" aria-label="Most popular"><span>★ Most ★</span><b>Popular</b><span>{CONFIG.brand}</span></span>
             )}
             <article className="rc">
               <div className="rc-top mono"><span>{CONFIG.brand.toUpperCase()} POS</span><span>PLAN 0{idx + 1}</span></div>
@@ -151,5 +151,17 @@ export function RevealAndTop() {
     <button className={`totop ${show ? "show" : ""}`} onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })} aria-label="Back to top">
       <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M12 20V4M5 11l7-7 7 7" /></svg>
     </button>
+  );
+}
+
+// Brand logo: purple eye mark (same as the app) + "OneLook" with a small grey "POS"
+export function Logo() {
+  return (
+    <span className="lg-wrap">
+      <span className="lg-mark" aria-hidden>
+        <svg viewBox="0 0 24 24" fill="none"><path d="M2.6 12C5.8 6.6 9 4.9 12 4.9S18.2 6.6 21.4 12C18.2 17.4 15 19.1 12 19.1S5.8 17.4 2.6 12Z" stroke="currentColor" strokeWidth="2.4" strokeLinejoin="round" /><circle cx="12" cy="12" r="3.7" fill="currentColor" /></svg>
+      </span>
+      <span className="lg-name">{CONFIG.brand}<small>POS</small></span>
+    </span>
   );
 }

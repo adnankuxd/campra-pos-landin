@@ -1,9 +1,10 @@
 // Edit brand, contacts and numbers here.
 // NOTE: stats & testimonials are placeholders — replace with real figures/quotes before going public.
 export const CONFIG = {
-  brand: "Campra",
+  brand: "OneLook",
+  siteUrl: "https://onelookpos.com",
   whatsapp: "923001234567", // international format, no + or spaces
-  email: "hello@campra.pk",
+  email: "hello@onelookpos.com",
   playStore: "https://play.google.com/store",
   demoUrl: "https://pos-psi-henna.vercel.app/",
   // Website enquiries go to this Supabase Edge Function (saves to the leads table, sends WhatsApp + email to the owner).

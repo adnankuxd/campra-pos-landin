@@ -1,4 +1,4 @@
-# Campra POS — Landing website (Next.js)
+# OneLook POS — Landing website (Next.js)
 
 Next.js 16 (App Router, TypeScript). Static export, so it runs on any host (Netlify, Vercel, Cloudflare).
 

@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { CONFIG, SCREENS } from "@/lib/config";
 import { F, FGROUPS, MARQ, Step } from "@/lib/content";
-import { ModalBtn, ModalLink, WaLink } from "./ui";
+import { Logo, ModalBtn, ModalLink, WaLink } from "./ui";
 import { WaIcon } from "./icons";
 import { PreviewBtn } from "./LivePreview";
 
@@ -107,7 +107,7 @@ export function Footer() {
       <Marquee />
       <footer>
         <div>
-          <Link href="/" className="logo purple">{CONFIG.brand}</Link>
+          <Link href="/" className="logo purple" aria-label={`${CONFIG.brand} POS home`}><Logo /></Link>
           <h3>Point of sale,<br />made simple.</h3>
           <p className="fp">See {CONFIG.brand} in action. Book a free demo and we will show you how it fits your shops.</p>
           <div className="soc">

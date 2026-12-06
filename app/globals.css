@@ -763,3 +763,11 @@ header.nav{padding-inline:max(var(--gutter),calc((100% - var(--maxw))/2))}
   .demo-wrap .demo{order:4}
 }
 .demo-eyebrow{display:block;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--p);margin-bottom:4px}
+
+/* Brand logo */
+.lg-wrap{display:inline-flex;align-items:center;gap:10px}
+.lg-mark{display:grid;place-items:center;width:1.25em;height:1.25em;border-radius:.36em;background:var(--p);color:#fff;flex:none}
+.lg-mark svg{width:72%;height:72%}
+.lg-name{display:inline-flex;align-items:baseline;gap:.22em;color:var(--ink)}
+.lg-name small{font-size:.5em;font-weight:600;letter-spacing:.06em;color:var(--mut)}
+.logo.purple .lg-name{color:var(--ink)}
