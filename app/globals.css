@@ -766,8 +766,8 @@ header.nav{padding-inline:max(var(--gutter),calc((100% - var(--maxw))/2))}
 
 /* Brand logo */
 .lg-wrap{display:inline-flex;align-items:center;gap:10px}
-.lg-mark{display:grid;place-items:center;width:1.25em;height:1.25em;border-radius:.36em;background:var(--p);color:#fff;flex:none}
-.lg-mark svg{width:72%;height:72%}
+.lg-mark{display:block;width:1.25em;height:1.25em;flex:none;--lg-bg:#181818;--lg-fg:#fff}
+[data-theme="dark"] .lg-mark{--lg-bg:#F5F5F5;--lg-fg:#181818}
 .lg-name{display:inline-flex;align-items:baseline;gap:.22em;color:var(--ink)}
 .lg-name small{font-size:.5em;font-weight:600;letter-spacing:.06em;color:var(--mut)}
 .logo.purple .lg-name{color:var(--ink)}

@@ -154,13 +154,21 @@ export function RevealAndTop() {
   );
 }
 
-// Brand logo: purple eye mark (same as the app) + "OneLook" with a small grey "POS"
+// Brand logo: the "1" tile (same as the app) + "OneLook" with a small grey "POS".
+// Light theme: dark tile with a white mark. Dark theme: light tile with a dark mark (colours in globals.css: .lg-mark)
+export function LogoMark() {
+  return (
+    <svg className="lg-mark" viewBox="0 0 512 512" aria-hidden>
+      <rect width="512" height="512" rx="81.92" fill="var(--lg-bg)" />
+      <rect x="259.565" y="249.547" width="69.2571" height="159.452" fill="var(--lg-fg)" />
+      <path d="M185.798 257.145C204.87 258.732 224.058 256.156 242.036 249.594C260.013 243.032 276.35 232.641 289.915 219.142C303.479 205.642 313.948 189.356 320.597 171.41C327.245 153.465 329.914 134.289 328.419 115.209L265.192 113.722C265.969 123.639 264.582 140.05 261.126 149.378C257.67 158.706 252.228 167.171 245.177 174.188C238.126 181.206 229.634 186.606 220.29 190.017C210.945 193.428 196.139 194.767 186.226 193.942L185.798 257.145Z" fill="var(--lg-fg)" />
+    </svg>
+  );
+}
 export function Logo() {
   return (
     <span className="lg-wrap">
-      <span className="lg-mark" aria-hidden>
-        <svg viewBox="0 0 24 24" fill="none"><path d="M2.6 12C5.8 6.6 9 4.9 12 4.9S18.2 6.6 21.4 12C18.2 17.4 15 19.1 12 19.1S5.8 17.4 2.6 12Z" stroke="currentColor" strokeWidth="2.4" strokeLinejoin="round" /><circle cx="12" cy="12" r="3.7" fill="currentColor" /></svg>
-      </span>
+      <LogoMark />
       <span className="lg-name">{CONFIG.brand}<small>POS</small></span>
     </span>
   );
