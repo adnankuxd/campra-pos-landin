@@ -3,7 +3,7 @@
 export const CONFIG = {
   brand: "OneLook",
   siteUrl: "https://onelookpos.com",
-  whatsapp: "923001234567", // international format, no + or spaces
+  whatsapp: "", // international format, no + or spaces (e.g. 923001234567). Empty = WhatsApp buttons are hidden and email is shown instead.
   email: "admin@onelookpos.com",
   // Legal details shown in the Terms, Privacy and Refund pages. legalName must match the company registration papers exactly (Paddle checks it).
   legalName: "9 Layers Tech",

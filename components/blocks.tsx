@@ -89,8 +89,10 @@ export function Talk({ second = "wa" }: { second?: "wa" | "demo" }) {
         <div className="big rv">Let’s Talk</div>
         <div className="cta">
           <ModalBtn kind="contact" cls="btn-p" label="Contact Us" />
-          {second === "wa" ? (
+          {second === "wa" && CONFIG.whatsapp ? (
             <WaLink className="btn btn-wa"><WaIcon /> WhatsApp</WaLink>
+          ) : second === "wa" ? (
+            <a className="btn btn-o" href={`mailto:${CONFIG.email}`}>{CONFIG.email}</a>
           ) : (
             <ModalBtn kind="demo" cls="btn-o" label="Book a Demo" />
           )}
@@ -130,6 +132,7 @@ export function Footer() {
           <ul>
             <li><Link href="/about/">About</Link></li>
             <li><ModalLink kind="contact">Contact us</ModalLink></li>
+            <li><a href={`mailto:${CONFIG.email}`}>{CONFIG.email}</a></li>
             <li><Link href="/faq/">FAQs</Link></li>
             <li><Link href="/privacy/">Privacy Policy</Link></li>
             <li><Link href="/terms/">Terms of Service</Link></li>

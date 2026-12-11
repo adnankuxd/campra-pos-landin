@@ -98,9 +98,9 @@ function LeadForm({ kind, extra, onClose }: { kind: Kind; extra?: string; onClos
       <div className="okbox">
         <div className="ck"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="3" strokeLinecap="round"><path d="m5 12 5 5 9-10" /></svg></div>
         <h3>Thank you, <b>{done.name.split(" ")[0]}!</b></h3>
-        <p style={{ color: "var(--mut)", margin: "12px 0 26px", lineHeight: 1.5 }}>We&apos;ve received your details. Our team will call you within one working day. Need us sooner? Message us on WhatsApp.</p>
+        <p style={{ color: "var(--mut)", margin: "12px 0 26px", lineHeight: 1.5 }}>We&apos;ve received your details. Our team will call you within one working day. Need us sooner? {CONFIG.whatsapp ? 'Message us on WhatsApp.' : <>Email <a href={`mailto:${CONFIG.email}`}>{CONFIG.email}</a>.</>}</p>
         <div style={{ display: "flex", gap: 10, justifyContent: "center", flexWrap: "wrap" }}>
-          <a className="btn btn-wa" href={waLink(txt)} target="_blank" rel="noopener"><WaIcon /> Send on WhatsApp</a>
+          {CONFIG.whatsapp && <a className="btn btn-wa" href={waLink(txt)} target="_blank" rel="noopener"><WaIcon /> Send on WhatsApp</a>}
           <button className="btn btn-o" onClick={onClose}>Close<span className="ar"><Arr /></span></button>
         </div>
       </div>
@@ -134,7 +134,7 @@ function LeadForm({ kind, extra, onClose }: { kind: Kind; extra?: string; onClos
         {failed && (
           <div className="full form-err">
             Couldn&apos;t send right now. Please try again, or{" "}
-            <a href={waLink(`${COPY[kind].h.join(" ")} — ${CONFIG.brand} POS`)} target="_blank" rel="noopener">message us on WhatsApp</a>.
+            {CONFIG.whatsapp ? <a href={waLink(`${COPY[kind].h.join(" ")} — ${CONFIG.brand} POS`)} target="_blank" rel="noopener">message us on WhatsApp</a> : <a href={`mailto:${CONFIG.email}`}>email {CONFIG.email}</a>}.
           </div>
         )}
         <div className="full" style={{ marginTop: 6 }}>

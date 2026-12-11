@@ -30,6 +30,7 @@ export function ModalLink({ kind, children, style }: { kind: K; children: React.
 }
 
 export function WaLink({ className, children }: { className: string; children: React.ReactNode }) {
+  if (!CONFIG.whatsapp) return null
   return (
     <a className={className} href={waLink(`Assalam o Alaikum! I'd like to know more about ${CONFIG.brand} POS for my shops.`)} target="_blank" rel="noopener">
       {children}
