@@ -85,7 +85,7 @@ export default function Privacy() {
 
         <h2>Contact</h2>
         <p>
-          {CONFIG.legalName} · <a href={`mailto:${CONFIG.email}`}>{CONFIG.email}</a> · {CONFIG.supportPhone}. See also our{" "}
+          {CONFIG.legalName} · <a href={`mailto:${CONFIG.email}`}>{CONFIG.email}</a>. See also our{" "}
           <Link href="/terms/">Terms of Service</Link> and <Link href="/refund/">Refund Policy</Link>.
         </p>
       </div>

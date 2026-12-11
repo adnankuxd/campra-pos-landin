@@ -104,7 +104,7 @@ export default function Terms() {
         <p>
           We work to keep the Service running all the time, but there may be short breaks for maintenance or problems outside our control (such as
           internet, power or third-party outages). Counters keep billing offline during such breaks. Support is available by email at{" "}
-          <a href={`mailto:${CONFIG.email}`}>{CONFIG.email}</a> and by phone or WhatsApp at {CONFIG.supportPhone}, during business hours in {CONFIG.country}.
+          <a href={`mailto:${CONFIG.email}`}>{CONFIG.email}</a>, during business hours in {CONFIG.country}.
         </p>
 
         <h2>12. Liability</h2>
@@ -126,7 +126,7 @@ export default function Terms() {
 
         <h2>15. Contact</h2>
         <p>
-          {CONFIG.legalName} · Email <a href={`mailto:${CONFIG.email}`}>{CONFIG.email}</a> · Phone {CONFIG.supportPhone}. For questions about a
+          {CONFIG.legalName} · Email <a href={`mailto:${CONFIG.email}`}>{CONFIG.email}</a>. For questions about a
           payment, a receipt or a refund you can also contact Paddle at{" "}
           <a href="https://paddle.net" target="_blank" rel="noopener noreferrer">paddle.net</a>.
         </p>

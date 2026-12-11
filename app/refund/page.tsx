@@ -33,7 +33,7 @@ export default function Refund() {
         <h2>How to ask for a refund</h2>
         <ul>
           <li>Go to <a href="https://paddle.net" target="_blank" rel="noopener noreferrer">paddle.net</a>, find your order with the email address you used at checkout, and ask for a refund; or</li>
-          <li>email us at <a href={`mailto:${CONFIG.email}`}>{CONFIG.email}</a> or call {CONFIG.supportPhone} with the email address you used at checkout, and we will ask Paddle to refund you.</li>
+          <li>email us at <a href={`mailto:${CONFIG.email}`}>{CONFIG.email}</a> with the email address you used at checkout, and we will ask Paddle to refund you.</li>
         </ul>
         <p>
           Refunds go back to the card or payment method you paid with. Paddle usually processes them within 5 business days. How long it then takes
@@ -54,7 +54,7 @@ export default function Refund() {
 
         <h2>Contact</h2>
         <p>
-          {CONFIG.legalName} · <a href={`mailto:${CONFIG.email}`}>{CONFIG.email}</a> · {CONFIG.supportPhone}. This policy forms part of our{" "}
+          {CONFIG.legalName} · <a href={`mailto:${CONFIG.email}`}>{CONFIG.email}</a>. This policy forms part of our{" "}
           <Link href="/terms/">Terms of Service</Link>.
         </p>
       </div>
