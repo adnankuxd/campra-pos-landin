@@ -30,13 +30,14 @@ export const JOBS: Record<string, { h: string; s: { d: string; m: string; to: st
     {d:"The live dashboard shows the sales trend, day against night shift, cash against card and QR, and the people on duty, for any day, week, month or year.",m:"dashboard",to:"/features/dashboard"},
   ]},
 };
-export const MODS = [["Loyalty Points","Rewards for regulars"],["Supplier Auto-Orders","Reorder before stock runs out"],["Online Store","Sell on your website"],["Delivery App","Riders & tracking"],["Shelf Labels","Print price labels"],["Accounting Export","Send books to your accountant"],["Customer App","Offers & digital receipts"],["Gift Cards","Prepaid cards for customers"]];
+export const MODS = [["Supplier Auto-Orders","Reorder before stock runs out"],["Shelf Labels","Print price labels"],["Accounting Export","Send books to your accountant"],["Multi-counter Sync","More counters in one shop"],["Payroll Export","Salary sheets for your bank"],["Expiry Planner","Plan stock around expiry dates"],["Branch Transfers","Move stock between shops"],["Audit Scheduler","Plan audits for every shop"]];
 
 export const FAQ: Record<string, [string, string][]> = {
   "Owners":[
     ["Can I see all my shops from one place?","Yes. The head office dashboard shows live sales, stock and cash for every shop, and the owner app shows the same numbers on your phone."],
     ["What happens if a shop loses internet?","Billing keeps working offline. Bills are saved on the counter and sync to head office as soon as the internet is back. Nothing is lost."],
     ["Does it work with FBR?","Yes. Invoices can be reported to FBR's POS integration, and each receipt carries its FBR invoice number and QR code."],
+    ["Does OneLook send messages to my customers?","No. OneLook is point-of-sale and back-office software for your own team. Reports and alerts go only to the owner, managers and auditors you add. It does not send marketing, offers or bulk messages to shoppers."],
     ["How is pricing worked out?","You pay per shop, per month or per year, in US dollars. Every plan starts with a 14-day free trial and you can cancel any time. Starter covers up to 2 shops, Chain up to 25 shops, and larger chains get an Enterprise quote after a short demo."],
   ],
   "Cashiers":[
@@ -97,10 +98,10 @@ export const F: Record<string, { g: string; t: string; s: string; steps: Step[] 
     ["Exceptions first","The audit screen puts unusual activity on top: big refunds, repeated voids, late-night bills.",["Exception rules","Risk flags","Daily exception report"],"audit"],
     ["Cash checks","Compare cash closings with sales for every shift, and see differences at a glance.",["Shift reconciliations","Difference trends","Per-cashier history"],"shift"],
     ["Remote spot checks","Request a stock count for any item at any shop and compare it with the system count.",["Spot count requests","Count vs system","Follow-up notes"],"stock"]]},
-  whatsapp:{g:"Head Office",t:"WhatsApp Reports",s:"Your daily numbers, where you already look.",steps:[
+  whatsapp:{g:"Head Office",t:"Owner Reports",s:"Your own daily numbers, sent only to you and your team.",steps:[
     ["Nightly closing report","Sales, cash, refunds and top items from every shop, sent to the owner each night.",["All shops in one message","Totals and highlights","Choose who receives it"],"reports"],
     ["Instant alerts","Low stock, big refunds, cash differences and offline shops trigger an alert straight away.",["Choose alert types","Per-shop thresholds","Quiet hours"],"reports"],
-    ["Message templates","Send payment reminders, offers and supplier orders from ready templates.",["Udhaar reminders","Offer broadcasts","Supplier orders"],"reports"],
+    ["Only your own team","Reports and alerts go to the owner, managers and auditors you add. OneLook never sends messages to your shoppers.",["Owner and staff only","No customer messaging","You choose who receives"],"reports"],
     ["Weekly and monthly summaries","Comparisons by shop and by week, with a PDF attached for your records.",["Weekly comparison","Monthly PDF","Growth by shop"],"dashboard"]]},
   fbr:{g:"Head Office",t:"FBR Integration",s:"Tax-ready invoices from every counter.",steps:[
     ["Invoices reported automatically","Each sale can be reported to FBR's POS system as it happens.",["Real-time reporting","Retry when offline","Status per invoice"],"billing"],
@@ -130,7 +131,7 @@ export const F: Record<string, { g: string; t: string; s: string; steps: Step[] 
   credit:{g:"Shop Counter",t:"Customer Credit (Udhaar)",s:"Udhaar without the khata.",steps:[
     ["Sell on credit","Add a customer to the bill and mark it as credit. Limits stop anyone going too far.",["Customer accounts","Credit limits","Guarantor details"],"billing"],
     ["Balances at a glance","See every customer's balance, last payment and how long it's been due.",["Customer ledger","Ageing report","Shop-wise balances"],"stock"],
-    ["Reminders on WhatsApp","Send a polite reminder with the balance in one tap.",["One-tap reminders","Scheduled reminders","Payment links"],"reports"],
+    ["Due list for the manager","See who is overdue and by how much, so the shop can follow up in person.",["Overdue list","Days outstanding","Printable statement"],"reports"],
     ["Record payments","Payments are recorded at any shop and the balance updates everywhere.",["Pay at any branch","Partial payments","Receipts for payments"],"shift"]]},
 };
 export const FGROUPS: Record<string, string[]> = {"Head Office":["dashboard","stock","purchases","pricing","staff","expenses","audit","whatsapp","fbr"],"Shop Counter":["billing","barcode","returns","shift","credit"]};
@@ -140,7 +141,7 @@ export const PORTALS: Record<string, { t: string; s: string; steps: Step[] }> = 
     ["See today's sale across every shop","Total sale, purchases, cash short and shops not closed, live for all 150 shops, with day and night shift side by side.",["Live totals for the whole chain","Day vs night shift","Cash vs card and QR"],"dashboard"],
     ["Rank every shop","Shops ranked by today's sale with change from yesterday, cash short and closing status. Export the list any time.",["North, Central and South filters","Top 5 and bottom 5","Not-closed shops at a glance"],"shops"],
     ["Stop overpaying suppliers","Every purchase bill is checked against the network average rate, and bills without an invoice photo are counted.",["Above-benchmark flags","Missing invoice photos","Supplier on every line"],"purchases"],
-    ["Get the day's report on WhatsApp","At 8 PM and 8 AM the summary lands on your phone: sale, top and lowest shops, cash short and shops not closed.",["Twice-daily summary","English or Urdu","Sent-report history"],"reports"]]},
+    ["Get the day's report on your phone","At 8 PM and 8 AM the summary lands on your phone: sale, top and lowest shops, cash short and shops not closed.",["Twice-daily summary","English or Urdu","Sent-report history"],"reports"]]},
   cashier:{t:"Shop Counter",s:"Fast billing your cashier learns in a day.",steps:[
     ["Bill a customer in seconds","Scan a barcode or tap a popular item. Names show in English and Urdu, and low-stock items are marked.",["Barcode or tap to add","English and Urdu item names","Cash, card or QR"],"billing"],
     ["Prices locked by head office","The cashier can change quantity, never price. Voiding a bill is recorded, so every rupee has a name on it.",["Locked prices","GST included in total","Voids on the record"],"billing"],

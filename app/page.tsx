@@ -151,12 +151,12 @@ export default function Home() {
           <div className="bcol">
             <div className="bc b-uf"><span>USER FRIENDLY</span></div>
             <div className="bc b-num"><b>14</b><span>Days free trial</span></div>
-            <div className="bc b-msg"><h5>Message templates</h5><p>Send daily sales, stock alerts and udhaar reminders on WhatsApp in seconds.</p>
+            <div className="bc b-msg"><h5>Alerts for your team</h5><p>Daily sales, low stock and cash differences, sent only to the owner and managers you choose.</p>
               <div className="tags">
                 <span className="tg" style={{ left: 10, top: 10, transform: "rotate(-20deg)", border: "1.5px solid #f39a68" }}>Daily Report</span>
                 <span className="tg" style={{ left: 0, top: 96, transform: "rotate(-55deg)" }}><i />Low Stock</span>
                 <span className="tg" style={{ left: 70, top: 90, width: 46, height: 46, padding: 0, justifyContent: "center", background: "#7D4CFF", borderRadius: "50%" }}>✉</span>
-                <span className="tg" style={{ right: -24, top: 80, transform: "rotate(-90deg)" }}><i style={{ background: "#f39a68" }} />OFFER · <i />AUDIT ALERT</span>
+                <span className="tg" style={{ right: -24, top: 80, transform: "rotate(-90deg)" }}><i style={{ background: "#f39a68" }} />CASH SHORT · <i />AUDIT ALERT</span>
                 <span className="tg" style={{ left: 6, top: 180, background: "#3a2a24", color: "#f39a68", fontSize: 11 }}>PKR</span>
                 <span className="tg" style={{ left: 66, top: 160, transform: "rotate(30deg)" }}>Udhaar ✓</span>
               </div>
