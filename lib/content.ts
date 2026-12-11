@@ -37,7 +37,7 @@ export const FAQ: Record<string, [string, string][]> = {
     ["Can I see all my shops from one place?","Yes. The head office dashboard shows live sales, stock and cash for every shop, and the owner app shows the same numbers on your phone."],
     ["What happens if a shop loses internet?","Billing keeps working offline. Bills are saved on the counter and sync to head office as soon as the internet is back. Nothing is lost."],
     ["Does it work with FBR?","Yes. Invoices can be reported to FBR's POS integration, and each receipt carries its FBR invoice number and QR code."],
-    ["How is pricing worked out?","You pay per counter, per month. Starter is for a single shop, Chain covers up to 25 shops, and larger chains get an Enterprise quote after a short demo."],
+    ["How is pricing worked out?","You pay per shop, per month or per year, in US dollars. Every plan starts with a 14-day free trial and you can cancel any time. Starter covers up to 2 shops, Chain up to 25 shops, and larger chains get an Enterprise quote after a short demo."],
   ],
   "Cashiers":[
     ["How long does it take to learn?","Most cashiers are billing confidently on their first day. The screen is in Urdu and English, with big buttons and quick keys."],
@@ -157,14 +157,14 @@ export const SHOPS: [string,string,number,number][] =[["Peshawar Ring Rd","Pesha
 
 export const rs = (n: number) => "Rs " + n.toLocaleString("en-PK");
 
-// Pricing plans (PKR, per counter per month). Suggested prices — confirm before going public.
+// Pricing plans (USD, per shop). Must match the plans sold in the app (Paddle billing_plans). DRAFT prices — confirm before going public.
 export type Plan = { name: string; tag: string; price: string; unit: string; note: string; limits: string[]; feats: string[]; cta: string; kind: "demo" | "sales"; popular?: boolean };
 export const PLANS: Plan[] = [
-  { name: "Starter", tag: "For a single shop", price: "Rs 2,500", unit: "/ counter / month", note: "Billed monthly · 1 shop",
-    limits: ["1 shop", "Up to 3 counters", "Owner, manager & cashier logins"],
+  { name: "Starter", tag: "For 1 or 2 shops", price: "$15", unit: "/ shop / month", note: "14-day free trial · or $150 per shop per year",
+    limits: ["Up to 2 shops", "Unlimited counters", "Owner, manager & cashier logins"],
     feats: ["Fast billing in Urdu & English", "Barcode scanning & receipts", "Stock, low-stock & expiry", "Blind shift close", "Returns with manager PIN", "FBR-ready invoices", "Daily WhatsApp report", "Owner app on your phone"],
     cta: "Book a Demo", kind: "demo" },
-  { name: "Chain", tag: "For 2 to 25 shops", price: "Rs 3,500", unit: "/ counter / month", note: "Billed monthly · priced per counter", popular: true,
+  { name: "Chain", tag: "For up to 25 shops", price: "$25", unit: "/ shop / month", note: "14-day free trial · or $250 per shop per year", popular: true,
     limits: ["Up to 25 shops", "Unlimited counters", "Head office, manager & cashier logins"],
     feats: ["Everything in Starter", "Head office dashboard for all shops", "One price list for every shop", "Purchases from approved suppliers", "Staff, leave & payroll", "Expense approvals", "Blind stock counts", "Partners & profit shares", "Monthly report for every shop"],
     cta: "Book a Demo", kind: "demo" },

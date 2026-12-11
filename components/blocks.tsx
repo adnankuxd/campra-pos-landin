@@ -133,6 +133,7 @@ export function Footer() {
             <li><Link href="/faq/">FAQs</Link></li>
             <li><Link href="/privacy/">Privacy Policy</Link></li>
             <li><Link href="/terms/">Terms of Service</Link></li>
+            <li><Link href="/refund/">Refund Policy</Link></li>
           </ul>
         </div>
       </footer>

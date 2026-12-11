@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { CONFIG } from "@/lib/config";
 import { Footer, Label, Marquee, Talk } from "@/components/blocks";
 import { FaqTabs, Testimonials } from "@/components/interactive";
@@ -115,7 +116,7 @@ export default function Home() {
         <Label>Pricing</Label>
         <h2 className="h">Simple pricing that <b>grows with you</b></h2>
         <PricingCards />
-        <p className="plans-foot">Prices in PKR, per counter, per month. Hardware (scanners, printers) is not included. Not sure which plan fits? <ModalLink kind="sales">Talk to sales</ModalLink></p>
+        <p className="plans-foot">Prices in US dollars, per shop. Sales tax is added at checkout where it applies. Cancel any time; see our <Link href="/refund/">Refund Policy</Link>. Hardware (scanners, printers) is not included. Not sure which plan fits? <ModalLink kind="sales">Talk to sales</ModalLink></p>
       </section>
       <section>
         <Label>What Shops Say</Label>

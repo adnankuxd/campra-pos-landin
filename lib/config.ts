@@ -5,6 +5,11 @@ export const CONFIG = {
   siteUrl: "https://onelookpos.com",
   whatsapp: "923001234567", // international format, no + or spaces
   email: "hello@onelookpos.com",
+  // Legal details shown in the Terms, Privacy and Refund pages. legalName must match the company registration papers exactly (Paddle checks it).
+  legalName: "OneLook POS",
+  country: "Pakistan",
+  supportPhone: "+92 300 1234567", // TODO: real support number (Paddle wants buyer support email + phone on the site)
+  legalUpdated: "11 December 2026",
   playStore: "https://play.google.com/store",
   demoUrl: "https://pos-psi-henna.vercel.app/",
   // Website enquiries go to this Supabase Edge Function (saves to the leads table, sends WhatsApp + email to the owner).
