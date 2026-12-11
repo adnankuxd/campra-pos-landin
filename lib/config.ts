@@ -1,5 +1,4 @@
 // Edit brand, contacts and numbers here.
-// NOTE: stats & testimonials are placeholders — replace with real figures/quotes before going public.
 export const CONFIG = {
   brand: "OneLook",
   siteUrl: "https://onelookpos.com",
@@ -13,7 +12,6 @@ export const CONFIG = {
   demoUrl: "https://pos-psi-henna.vercel.app/",
   // Website enquiries go to this Supabase Edge Function (saves to the leads table, sends WhatsApp + email to the owner).
   leadEndpoint: "https://tmcgwfjgvuuwgxqwxvwi.supabase.co/functions/v1/submit-lead",
-  stats: { shops: "150+", cashiers: "2.5k", bills: "1.6M", bento: "112", happy: "12K" },
 };
 
 export const waLink = (text: string) =>

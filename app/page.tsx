@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { CONFIG } from "@/lib/config";
 import { Footer, Label, Marquee, Talk } from "@/components/blocks";
-import { FaqTabs, Testimonials } from "@/components/interactive";
+import { FaqTabs } from "@/components/interactive";
 import AppDemo from "@/components/AppDemo";
 import { PreviewBtn } from "@/components/LivePreview";
 import { ONE_SYSTEM, THREE_JOBS } from "@/lib/appdemo";
@@ -10,7 +10,6 @@ import { Chips, Diamonds, Phones, QrMark } from "@/components/art";
 import { Check, Ico, P } from "@/components/icons";
 
 export default function Home() {
-  const st = CONFIG.stats;
   return (
     <div className="home">
       <div className="hero">
@@ -119,11 +118,6 @@ export default function Home() {
         <p className="plans-foot">Prices in US dollars, per shop. Sales tax is added at checkout where it applies. Cancel any time; see our <Link href="/refund/">Refund Policy</Link>. Hardware (scanners, printers) is not included. Not sure which plan fits? <ModalLink kind="sales">Talk to sales</ModalLink></p>
       </section>
       <section>
-        <Label>What Shops Say</Label>
-        <h2 className="h">Shops that <b>run on {CONFIG.brand}</b></h2>
-        <Testimonials />
-      </section>
-      <section>
         <Label>FAQ</Label>
         <h2 className="h">Questions shops <b>ask us</b></h2>
         <FaqTabs />
@@ -138,7 +132,7 @@ export default function Home() {
         <div className="bento">
           <div className="bcol">
             <div className="bc b1"><small>{CONFIG.brand}</small><h3>Simple shop management</h3><p>Free demo ·<br />Free setup help</p></div>
-            <div className="bc b-12k"><b>{st.happy}</b><p>bills every day</p>
+            <div className="bc b-12k"><b>Offline</b><p>billing keeps working without internet</p>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <div className="avs"><img src="/img/av1.webp" alt="" /><div>✦</div><img src="/img/av2.webp" alt="" /></div>
             </div>
@@ -156,7 +150,7 @@ export default function Home() {
           </div>
           <div className="bcol">
             <div className="bc b-uf"><span>USER FRIENDLY</span></div>
-            <div className="bc b-num"><b>{st.bento}</b><span>Shops onboarded</span></div>
+            <div className="bc b-num"><b>14</b><span>Days free trial</span></div>
             <div className="bc b-msg"><h5>Message templates</h5><p>Send daily sales, stock alerts and udhaar reminders on WhatsApp in seconds.</p>
               <div className="tags">
                 <span className="tg" style={{ left: 10, top: 10, transform: "rotate(-20deg)", border: "1.5px solid #f39a68" }}>Daily Report</span>

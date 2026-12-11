@@ -8,7 +8,6 @@ import { Arr, Ico, P } from "@/components/icons";
 export const metadata: Metadata = { title: `About us — ${CONFIG.brand} POS` };
 
 export default function About() {
-  const st = CONFIG.stats;
   return (
     <>
       <div className="phero" style={{ minHeight: 440, textAlign: "center" }}>
@@ -77,13 +76,13 @@ export default function About() {
       </section>
 
       <section style={{ background: "var(--card)", border: 0 }}>
-        <Label serif>Numbers</Label>
-        <h2 className="h">Numbers that keep growing</h2>
+        <Label serif>At a glance</Label>
+        <h2 className="h">Built for real shops</h2>
         <div className="nums">
           {[
-            [st.shops, "Shops onboarded", "Shops running billing, stock and reports on one system.", ["Grocery", "Pharmacy"]],
-            [st.cashiers, "Cashiers trained", "Cashiers billing confidently from their first day.", ["Urdu + English", "Offline Ready"]],
-            [st.bills, "Bills processed", "Cash, card and wallet sales recorded and reported.", ["Easypaisa", "JazzCash", "SadaPay"]],
+            ["14 days", "Free trial", "Try every feature on your own shops before the first payment.", ["Cancel any time", "No setup fee"]],
+            ["2", "Languages", "Cashiers bill in Urdu or English, whichever they read best.", ["Urdu + English", "Offline Ready"]],
+            ["1", "System for every shop", "Billing, stock, staff and reports for all your shops in one place.", ["Head office", "Every counter"]],
           ].map(([n, h, p, tags]) => (
             <div className="num rv" key={h as string}>
               <div className="ntags">{(tags as string[]).map((t) => <span key={t}>{t}</span>)}</div>
