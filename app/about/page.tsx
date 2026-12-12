@@ -80,7 +80,7 @@ export default function About() {
         <h2 className="h">Built for real shops</h2>
         <div className="nums">
           {[
-            ["14 days", "Free trial", "Try every feature on your own shops before the first payment.", ["Cancel any time", "No setup fee"]],
+            ["14", "Days free trial", "Try every feature on your own shops before the first payment.", ["Cancel any time", "No setup fee"]],
             ["2", "Languages", "Cashiers bill in Urdu or English, whichever they read best.", ["Urdu + English", "Offline Ready"]],
             ["1", "System for every shop", "Billing, stock, staff and reports for all your shops in one place.", ["Head office", "Every counter"]],
           ].map(([n, h, p, tags]) => (
