@@ -91,9 +91,7 @@ export function Talk({ second = "wa" }: { second?: "wa" | "demo" }) {
           <ModalBtn kind="contact" cls="btn-p" label="Contact Us" />
           {second === "wa" && CONFIG.whatsapp ? (
             <WaLink className="btn btn-wa"><WaIcon /> WhatsApp</WaLink>
-          ) : second === "wa" ? (
-            <a className="btn btn-o" href={`mailto:${CONFIG.email}`}>{CONFIG.email}</a>
-          ) : (
+          ) : second === "wa" ? null : (
             <ModalBtn kind="demo" cls="btn-o" label="Book a Demo" />
           )}
         </div>
@@ -113,10 +111,6 @@ export function Footer() {
           <h3>Point of sale,<br />made simple.</h3>
           <p className="fp">See {CONFIG.brand} in action. Book a free demo and we will show you how it fits your shops.</p>
           <div className="soc">
-            <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" fill="#8E33FF" /><circle cx="12" cy="12" r="4" fill="none" stroke="#fff" strokeWidth="2" /></svg></a>
-            <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor" /><path d="M8 10v6M8 7.5v.1M11 16v-6M11 12.5c0-1.5 1-2.5 2.2-2.5S15.5 11 15.5 12.5V16" stroke="var(--card)" strokeWidth="1.8" strokeLinecap="round" /></svg></a>
-            <a href="#" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" fill="currentColor" /><path d="M15 8h-1.5c-1 0-1.5.5-1.5 1.5V22M10 13h5" stroke="var(--card)" strokeWidth="2" /></svg></a>
-            <a href="#" aria-label="X"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 5.8a8.5 8.5 0 0 1-2.4.7 4.2 4.2 0 0 0 1.8-2.3 8.4 8.4 0 0 1-2.6 1 4.2 4.2 0 0 0-7.2 3.8A12 12 0 0 1 3 4.6a4.2 4.2 0 0 0 1.3 5.6 4.2 4.2 0 0 1-1.9-.5 4.2 4.2 0 0 0 3.4 4.1 4.2 4.2 0 0 1-1.9.1 4.2 4.2 0 0 0 3.9 2.9A8.5 8.5 0 0 1 2 18.5 12 12 0 0 0 8.3 20c7.6 0 11.7-6.3 11.7-11.7v-.5A8.4 8.4 0 0 0 22 5.8Z" /></svg></a>
             <span>© {new Date().getFullYear()} {CONFIG.legalName}. {CONFIG.brand} POS is a product of {CONFIG.legalName}. All rights reserved.</span>
           </div>
         </div>
@@ -132,7 +126,6 @@ export function Footer() {
           <ul>
             <li><Link href="/about/">About</Link></li>
             <li><ModalLink kind="contact">Contact us</ModalLink></li>
-            <li><a href={`mailto:${CONFIG.email}`}>{CONFIG.email}</a></li>
             <li><Link href="/faq/">FAQs</Link></li>
             <li><Link href="/privacy/">Privacy Policy</Link></li>
             <li><Link href="/terms/">Terms of Service</Link></li>
